@@ -2,10 +2,10 @@
 
 > ¿Puede un modelo predecir si un estudiante va a aprobar con solo 2 variables?
 
-**Demo:** [Probar aquí](https://tu-demo.streamlit.app)
+<!-- **Demo:** [Probar aquí](https://tu-demo.streamlit.app) -->
 
 ## 📋 Problema
-Una universidad quiere detectar a tiempo a los estudiantes en riesgo de reprobar.
+Una institución educativa quiere detectar a tiempo a los estudiantes en riesgo de reprobar.
 
 ## 📊 Datos
 - 1,000 estudiantes (sintéticos)
