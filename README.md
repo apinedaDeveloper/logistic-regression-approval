@@ -17,3 +17,9 @@ Regresión Logística. No es una línea, es una curva S (sigmoide) que da probab
 
 ```python
 P(aprobar) = 1 / (1 + e^-(w1*horas + w2*nota + b))
+
+## 📈 Resultados
+Accuracy: 82%
+Precision: 80%
+Recall: 78%
+F1-Score: 79%
